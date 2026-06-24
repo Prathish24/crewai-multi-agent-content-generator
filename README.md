@@ -1,54 +1,47 @@
-# BlogWritingCrew Crew
+# CrewAI Multi-Agent Content Generator
 
-Welcome to the BlogWritingCrew Crew project, powered by [crewAI](https://crewai.com). This template is designed to help you set up a multi-agent AI system with ease, leveraging the powerful and flexible framework provided by crewAI. Our goal is to enable your agents to collaborate effectively on complex tasks, maximizing their collective intelligence and capabilities.
+## Overview
 
-## Installation
+A multi-agent AI application built using CrewAI and Google Gemini 2.5 Flash that automates blog writing and social media content generation.
 
-Ensure you have Python >=3.10 <3.14 installed on your system. This project uses [UV](https://docs.astral.sh/uv/) for dependency management and package handling, offering a seamless setup and execution experience.
+## Features
 
-First, if you haven't already, install uv:
+* Multi-Agent Workflow
+* Blog Content Generation
+* Social Media Post Generation
+* Google Gemini 2.5 Flash Integration
+* YAML-based Agent Configuration
 
-```bash
-pip install uv
-```
+## Tech Stack
 
-Next, navigate to your project directory and install the dependencies:
+* Python
+* CrewAI
+* Google Gemini 2.5 Flash
+* UV
 
-(Optional) Lock the dependencies and install them by using the CLI command:
-```bash
-crewai install
-```
-### Customizing
+## Project Structure
 
-**Add your `OPENAI_API_KEY` into the `.env` file**
+src/
+├── blog_writing_crew/
+│ ├── crew.py
+│ ├── main.py
+│ ├── config/
+│ └── tools/
 
-- Modify `src/blog_writing_crew/config/agents.yaml` to define your agents
-- Modify `src/blog_writing_crew/config/tasks.yaml` to define your tasks
-- Modify `src/blog_writing_crew/crew.py` to add your own logic, tools and specific args
-- Modify `src/blog_writing_crew/main.py` to add custom inputs for your agents and tasks
+output/
+├── blog_post.md
+└── social_posts.md
 
-## Running the Project
+## Sample Outputs
 
-To kickstart your crew of AI agents and begin task execution, run this from the root folder of your project:
+* Blog articles
+* LinkedIn posts
+* Twitter/X threads
 
-```bash
-$ crewai run
-```
+## Learning Outcomes
 
-This command initializes the blog-writing-crew Crew, assembling the agents and assigning them tasks as defined in your configuration.
-
-This example, unmodified, will run the create a `report.md` file with the output of a research on LLMs in the root folder.
-
-## Understanding Your Crew
-
-The blog-writing-crew Crew is composed of multiple AI agents, each with unique roles, goals, and tools. These agents collaborate on a series of tasks, defined in `config/tasks.yaml`, leveraging their collective skills to achieve complex objectives. The `config/agents.yaml` file outlines the capabilities and configurations of each agent in your crew.
-
-## Support
-
-For support, questions, or feedback regarding the BlogWritingCrew Crew or crewAI.
-- Visit our [documentation](https://docs.crewai.com)
-- Reach out to us through our [GitHub repository](https://github.com/joaomdmoura/crewai)
-- [Join our Discord](https://discord.com/invite/X4JWnZnxPb)
-- [Chat with our docs](https://chatg.pt/DWjSBZn)
-
-Let's create wonders together with the power and simplicity of crewAI.
+* Agentic AI
+* Multi-Agent Systems
+* Prompt Engineering
+* LLM Integration
+* Workflow Automation
